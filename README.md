@@ -8,7 +8,8 @@ contribute to is built.
 ## What is here today
 
 - A Next.js 16 scaffold (App Router, React 19, TypeScript, Tailwind CSS 4) in `src/app/`.
-  The page is still the create-next-app placeholder.
+  The page is an empty dashboard shell: a sidebar and a content area that scroll
+  independently.
 - The engineering gates: formatter, linter, typecheck, production build, Markdown link
   checker and a public-repository guardrail, run by git hooks locally and by GitHub
   Actions on every push and pull request. See [`docs/engineering-practices.md`](docs/engineering-practices.md)
@@ -53,5 +54,5 @@ the same checks on a hosted runner, one named job each, so they can be required 
 .husky/           pre-commit (format staged files) and pre-push (ci + build)
 docs/             Living documents, link-checked in CI
 scripts/          Hand-written checkers and their proof-of-failure tests
-src/app/          Next.js App Router: layout, page, global styles
+src/app/          Next.js App Router: root layout, global styles, (dashboard) shell and page
 ```
